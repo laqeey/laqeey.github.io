@@ -8,19 +8,22 @@
 "Vision":
   color: "#009f36"
   
-"ACL":
+"ACL 2026":
   color: "#8e24aa"
   url: "https://2026.aclweb.org/"
 
-"ICML":
+"ICML 2026":
   color: "#8e24aa"
   url: "https://icml.cc/"
 
-"COLM":
+"COLM 2025":
   color: "#8e24aa"
   url: "https://colmweb.org/"
 
-"CCS":
+"CCS 2026":
   color: "#8e24aa"
   url: "https://www.sigsac.org/ccs/CCS2026/"
 
+"USENIX 2027":
+  color: "#8e24aa"
+  url: "https://www.usenix.org/conference/usenixsecurity27"
